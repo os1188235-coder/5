@@ -1,0 +1,6 @@
+{
+  "name": "Volare Pasta!",
+  "description": "이탈리아 마을 상공으로 파스타를 날리는 2D 아케이드 던지기 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
